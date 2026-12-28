@@ -1,0 +1,11 @@
+﻿{
+  "version": 1,
+  "anchor_score": 75.0,
+  "mode": "relative_reference",
+  "description": "Initial 75-point prototype anchor for relative comparison",
+  "metrics": {
+    "p95_jerk": null,
+    "lat_acc_rms": null,
+    "gyro_std": null
+  }
+}
